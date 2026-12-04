@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launch screen's mark: the app tile with the PlayZen mark on it, so it reads on
+     both the light and the dark launch background. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M24,0 H84 A24,24 0 0 1 108,24 V84 A24,24 0 0 1 84,108 H24 A24,24 0 0 1 0,84 V24 A24,24 0 0 1 24,0 Z"
+        android:fillColor="#0C1011" />
+    <path
+        android:pathData="M67.15,27.04 A30,30 0 1 1 32.42,33.16"
+        android:strokeColor="#35B49C"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M48,42 L68,54 L48,66"
+        android:strokeColor="#E8F0EF"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+</vector>

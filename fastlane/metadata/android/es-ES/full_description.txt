@@ -1,0 +1,130 @@
+PlayZen: más de cien juegos pequeños en una app.
+
+Los juegos:
+
+* Defensa de torres 
+* Sudoku 
+* Buscaminas 
+* Puntos y cajas 
+* Backgammon 
+* Mancala 
+* Nonograma 
+* FreeCell 
+* Reversi — voltea fichas
+* Molino — forma molinos
+* Senku — deja una sola ficha
+* Batalla naval — contra una IA honesta
+* Puentes — una solución
+* Descifra el código — tres niveles
+* Rompeladrillos — doce niveles
+* Pasur — juego de cartas persa
+* Mahjong — tres disposiciones
+* Ajedrez — IA y problemas
+* Hokm — el juego de cartas persa
+* Lluvia de bloques — sprint o maratón
+* Gomoku — cinco en línea
+* Go — 9×9 con recuento automático
+* Salida — saca las flechas
+* Blackjack — gana a la banca
+* Bola 8 — tu grupo y al final la 8
+* Snooker — 6, 10 o 15 rojas
+* Atasco — saca tu coche
+* Reacción en cadena — orbes que estallan
+* Ludo — lleva tus fichas a casa; de 2 a 4
+* Serpientes y escaleras — de 2 a 4
+* Dardos — 501 o 301, cierre en doble
+* Bolos — desliza para lanzar
+* Puzle deslizante — de 3×3 a 5×5
+* Rompecabezas — de 12 a 150 piezas
+* Damas — clásicas, españolas o Huevo Style
+* Solitario — roba una o tres
+* Ocho loco — dos reglas
+* Gin Rummy — combinaciones, hasta 100
+* Shelem — Hokm con subasta
+* Spider — uno, dos o cuatro palos
+* Parejas — el juego de memoria
+* Gorilas — plátanos y viento
+* Salto — de plataforma en plataforma
+* Tanques — dispara entre colinas
+* Ajedrez chino — xiangqi
+* Ping-pong — a 11 puntos
+* Air hockey — a siete goles
+* Eco — repite el orden
+* Apagón — apaga todas las luces
+* Pasillo — cruza y pon muros
+* Enlaces — une tus dos bordes
+* Sumas — borra números
+* Torre arriba — apila bloques
+* Dominó — contra un bot
+* Ordena el agua — un color por tubo
+* Fútbol de chapas — lanza tus chapas
+* Serpenteo — come y crece
+* Trío — tres cartas, iguales o distintas
+* Territorios — un animal por región
+* Cuatro en línea — junta cuatro
+* Cumbre — tumba cartas bajas
+* Cañerías — gira tuberías
+* Dobles — une parejas hasta 2048
+* Almacenero — empuja cada caja a su sitio
+* Asalto estelar — despeja las oleadas
+* Cruce — el erizo cruza la carretera
+* Carrom — mete fichas en las troneras
+* Caída de números — une iguales hasta 2048
+* Trepacolinas — sube colinas
+* Circuito — carrera
+* Moto veloz — esquiva el tráfico en moto
+* Comilón — come semillas
+* Riada — pon tubería a tiempo
+* Encaje — encaja piezas
+* Cinco Dados — tira y rellena 13 casillas
+* Hex — une tus dos lados
+* Alunizador — aterriza con suavidad
+* Juego de la oca — carrera de dados
+* Tierra de dados — conquista el mapa
+* Esquina a esquina — llena la opuesta
+* Cuádruple — alinea cuatro piezas
+* Senet — carrera del antiguo Egipto
+* Juego para mascotas — para gatos
+* Panal — encaja piezas
+* Enano Amarillo — juego de cartas
+* Aldea — construye con dados
+* Empuja Fuera — saca canicas
+* Shogi — el ajedrez japonés
+* Bola en caída — bolas entre clavos
+* Dados del Mentiroso — apuesta y farolea
+* Gancho — pura habilidad
+* Laberinto — la bola a la bandera
+* Speed — cartas sin turnos
+* Cascada de bolas — a los bolsillos
+* Piano — tres octavas, 17 melodías
+* Lluvia de palabras — escríbelas
+* Matices — cartas de color con forma
+* Durak — gana o llévatelas
+* Colmenar — rodea a la reina
+* Lomas — jefes en colinas
+* Koi-Koi — cartas de flores
+* Colcha — cose piezas por color
+* Rueda — nombres y puntos
+* Palabra en flor — adivina palabras
+* Baldosas musicales — toca la melodía
+* Carriles gemelos — dos coches a la vez
+* Pásala — toma la carta o paga una ficha
+* Pirámide — parejas que suman 13
+* Sopa de letras — halla las palabras
+
+Alrededor de los juegos:
+
+* Un reto diario igual en todas partes
+* Una liga semanal sin conexión con cinco niveles
+* Más de 150 logros
+* Estadísticas y un perfil
+* En trece idiomas, con tema claro y oscuro
+
+Sobre la privacidad:
+
+* Único permiso: la vibración. Ni siquiera internet
+* Sin anuncios, compras, analíticas ni rastreo
+* Todo va en el paquete, hasta el sonido
+* El progreso queda en el dispositivo, sin copia en Google
+
+Gratis y de código abierto con la licencia MIT.

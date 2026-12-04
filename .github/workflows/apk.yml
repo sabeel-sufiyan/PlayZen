@@ -1,0 +1,77 @@
+name: Android debug APK
+
+# Builds an installable debug APK without any signing secret, so anyone can try the app:
+# run it by hand from the Actions tab, or push a change under android/. The signed release
+# APK for the stores is built by release.yml on a version tag.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - 'www/**'
+      - 'capacitor.config.json'
+      - '.github/workflows/apk.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    name: Build debug APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out
+        uses: actions/checkout@v7
+
+      - name: Set up Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Read the Gradle version from the wrapper
+        id: gradleversion
+        run: |
+          set -euo pipefail
+          V=$(sed -n 's|.*/gradle-\([0-9][^-]*\)-bin\.zip.*|\1|p' android/gradle/wrapper/gradle-wrapper.properties)
+          [ -n "$V" ] || { echo "Could not read the Gradle version from gradle-wrapper.properties"; exit 1; }
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6
+        with:
+          gradle-version: ${{ steps.gradleversion.outputs.version }}
+
+      - name: Read the version
+        id: version
+        run: |
+          set -euo pipefail
+          V=$(sed -n "s/^self\.APP_VERSION *= *'\([^']*\)'.*/\1/p" www/version.js)
+          VC=$(sed -n "s/^self\.APP_VERSION_CODE *= *\([0-9]*\).*/\1/p" www/version.js)
+          [ -n "$V" ] && [ -n "$VC" ] || { echo "Could not read the version from www/version.js"; exit 1; }
+          echo "name=$V" >> "$GITHUB_OUTPUT"
+          echo "code=$VC" >> "$GITHUB_OUTPUT"
+
+      # The build copies www/ into the app's assets itself (the syncWebAssets task), so
+      # there is no npx cap sync step and no node_modules in this job.
+      - name: Build
+        working-directory: android
+        run: gradle --no-daemon assembleDebug
+
+      - name: Check the APK exists and name it
+        run: |
+          set -euo pipefail
+          SRC=android/app/build/outputs/apk/debug/app-debug.apk
+          [ -f "$SRC" ] || { echo "No debug APK was produced at $SRC"; exit 1; }
+          cp "$SRC" "PlayZen-${{ steps.version.outputs.name }}-debug.apk"
+          ls -l "PlayZen-${{ steps.version.outputs.name }}-debug.apk"
+
+      - name: Upload the APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: PlayZen-${{ steps.version.outputs.name }}-debug
+          path: PlayZen-${{ steps.version.outputs.name }}-debug.apk
+          if-no-files-found: error

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The PlayZen mark: an open ring, left unfinished like an enso stroke, around a play
+     glyph. Everything sits inside the 66dp safe zone of the 108dp adaptive canvas, so no
+     launcher mask crops it. The same shape is www/favicon.svg. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- the ring, open at the top right: 288° of a 30 radius circle at (54,54) -->
+    <path
+        android:pathData="M67.15,27.04 A30,30 0 1 1 32.42,33.16"
+        android:strokeColor="#35B49C"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <!-- the play glyph, nudged right so it reads as centred -->
+    <path
+        android:pathData="M48,42 L68,54 L48,66"
+        android:strokeColor="#E8F0EF"
+        android:strokeWidth="5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+</vector>

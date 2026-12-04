@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The page's own backgrounds (the c-bg colour in www/lib/playzen.css), light here, dark in values-night -->
+    <color name="launchBackground">#F5F7F7</color>
+    <color name="iconBackground">#0C1011</color>
+</resources>

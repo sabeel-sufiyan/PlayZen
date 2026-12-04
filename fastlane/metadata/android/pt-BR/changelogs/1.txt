@@ -1,0 +1,3 @@
+PlayZen 1.0
+Nome e visual novos: grafite e turquesa, ícone novo, tela de abertura nova.
+Todos os jogos continuam aqui, e seguem funcionando sem internet.

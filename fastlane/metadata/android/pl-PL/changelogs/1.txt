@@ -1,0 +1,3 @@
+PlayZen 1.0
+Nowa nazwa i nowy wygląd: grafit i turkus, nowa ikona, nowy ekran startowy.
+Wszystkie gry są na miejscu i nadal działają offline.

@@ -1,0 +1,38 @@
+name: Apple
+
+# Talks to App Store Connect with the team key in APPLE_KEY_ID, APPLE_ISSUER_ID and
+# APPLE_KEY_P8 (#1110). check: read only, proves the key works and lists apps and bundle
+# ids. register-bundle: registers com.umaizsufiyan.playzen as an iOS bundle id if it is
+# missing. listing: fills the English (U.S.) App Store page from fastlane/metadata/ios.
+# testflight: read only, the beta groups and the review state of each build.
+# Secrets are only read here, never printed.
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'check or testflight (read only), register-bundle, or listing (fills the App Store page)'
+        required: true
+        default: check
+        type: choice
+        options: [check, register-bundle, testflight, listing, internal-testers]
+
+permissions:
+  contents: read
+
+jobs:
+  apple:
+    name: App Store Connect
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Call App Store Connect
+        env:
+          KEY_ID: ${{ secrets.APPLE_KEY_ID }}
+          ISSUER_ID: ${{ secrets.APPLE_ISSUER_ID }}
+          KEY_P8: ${{ secrets.APPLE_KEY_P8 }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          python3 -m pip install --quiet pyjwt cryptography
+          python3 tools/apple-asc.py "$MODE"

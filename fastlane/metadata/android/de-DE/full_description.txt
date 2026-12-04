@@ -1,0 +1,130 @@
+PlayZen: über hundert kleine Spiele in einer App.
+
+Die Spiele:
+
+* Turmverteidigung 
+* Sudoku 
+* Minesweeper 
+* Käsekästchen 
+* Backgammon 
+* Mancala 
+* Nonogramm 
+* FreeCell 
+* Reversi — Steine wenden
+* Mühle — Mühlen bauen
+* Solitär — lass einen Stift übrig
+* Schiffe versenken — gegen den Computer
+* Brücken — je eine Lösung
+* Codeknacker — drei Stufen
+* Breakout — zwölf Level, je drei Bälle
+* Pasur — das persische Kartenspiel
+* Mahjong — drei Aufstellungen, lösbar
+* Schach — KI, zu zweit, Rätsel
+* Hokm — persisches Kartenspiel
+* Blocksturz — fallende Steine
+* Gomoku — fünf in einer Reihe
+* Go — 9×9 mit automatischer Zählung
+* Ausweg — schick jeden Pfeil vom Brett
+* Blackjack — näher an 21
+* 8-Ball — deine Gruppe, zuletzt die 8
+* Snooker — 6, 10 oder 15 Rote
+* Stau — schieb die Autos weg
+* Kettenreaktion — Kugeln platzen in Ketten
+* Ludo — alle Figuren ins Ziel
+* Schlangen und Leitern — 2–4 Spieler
+* Darts — 501 oder 301, Finish auf Doppel
+* Bowling — zehn Frames, wischen
+* Schiebepuzzle — 3×3 bis 5×5
+* Puzzle — 12 bis 150 Teile
+* Dame — drei Regelwerke
+* Klondike — eine oder drei Karten ziehen
+* Verrückte Acht — iranisch oder int.
+* Gin Rommé — Kombinationen, bis 100
+* Shelem — Hokm mit Bieten, bis 505
+* Spider — eine, zwei oder vier Farben
+* Paare — das Memory-Spiel
+* Gorillas — Bananen und Wind
+* Hüpf — von Plattform zu Plattform
+* Panzer — fünf Waffen
+* Chinesisches Schach — Xiangqi
+* Pingpong — bis 11
+* Airhockey — bis sieben Tore
+* Echo — tippe die Folge nach
+* Lichter aus — lösche alle Lichter
+* Korridor — hinüber, Wände setzen
+* Brückenschlag — verbinde zwei Ränder
+* Summen — lösche Zahlen bis zur Summe
+* Turmbau — Blöcke auf den Turm
+* Domino — Fünfer oder einfach
+* Wassersortierung — Farben sortieren
+* Knopffußball — Scheiben ins Tor
+* Schlängler — fressen und wachsen
+* Trio — Dreiersets finden
+* Reviere — ein Tier je Revier
+* Vier in einer Reihe — vier in eine Linie
+* Gipfel — Karten abwerfen
+* Rohrwerk — Rohre drehen
+* Doppelt — Kacheln schieben, bis 2048
+* Lagerist — Kisten schieben
+* Sternenangriff — Wellen abwehren
+* Überweg — bring den Igel hinüber
+* Carrom — Steine einlochen
+* Zahlenfall — bis 2048
+* Hügelflitzer — Hügel und Benzin
+* Rennstrecke — Pixelrennen gegen Bots
+* Motorrad-Rausch — durch den Verkehr
+* Mampfer — Körner essen, Käfer meiden
+* Flut — Rohre legen
+* Einpassen — volle Linien räumen
+* Fünf Würfel — würfeln, 13 Felder füllen
+* Hex — verbinde deine beiden Seiten
+* Mondlander — sanft landen
+* Gänsespiel — Würfelrennen
+* Würfelland — die Karte erobern
+* Ecke an Ecke — Gegenecke füllen
+* Vierfalt — vier in einer Reihe
+* Senet — das altägyptische Rennen
+* Tierspiel — für Katzen und Kinder
+* Honigwabe — Sechsecke setzen
+* Gelber Zwerg — ein Kartenspiel
+* Dörfchen — mit Würfeln bauen
+* Kugelschubs — Kugeln vom Brett
+* Shogi — japanisches Schach
+* Kugelfall — Kugeln durch Stifte
+* Lügenwürfel — bieten und bluffen
+* Greifer — nur Geschick
+* Labyrinth — Kugel zur Fahne
+* Speed — Kartenrennen ohne Züge
+* Kugelflut — Kugeln in die Taschen
+* Klavier — drei Oktaven, 17 Lieder
+* Wörterregen — fallende Wörter tippen
+* Farbenspiel — Farbkarten mit Formen
+* Durak — stechen oder nehmen
+* Bienenstand — umzingle die Königin
+* Hügelland — Häuptlinge am Hang
+* Koi-Koi — japanische Blumenkarten
+* Flickendecke — nach Farbe nähen
+* Drehrad — Namen und Punkte
+* Wortblüte — Wörter raten
+* Melodiekacheln — tippen, Melodie spielen
+* Zwillingsspur — zwei Autos zugleich
+* Gib weiter — nehmen oder zahlen
+* Pyramide — Paare mit Summe 13
+* Wortsuche — versteckte Wörter finden
+
+Rund um die Spiele:
+
+* Ein Tagesrätsel, überall gleich, ohne Server
+* Eine Offline-Wochenliga mit fünf Stufen
+* Über 150 Erfolge
+* Statistik und Profil
+* Dreizehn Sprachen; helles und dunkles Design
+
+Zur Privatsphäre:
+
+* Einzige Berechtigung: Vibration, kein Internet
+* Keine Werbung, Käufe, Analyse oder Tracking
+* Alles im Paket, selbst der Ton
+* Fortschritt bleibt auf dem Gerät, ohne Google-Backup
+
+Kostenlos und Open Source unter der MIT-Lizenz.

@@ -1,0 +1,20 @@
+{
+  "appId": "com.umaizsufiyan.playzen",
+  "appName": "PlayZen",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "errorPath": "old-webview.html"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": false,
+    "webContentsDebuggingEnabled": false,
+    "minWebViewVersion": 79
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "disable"
+    }
+  }
+}
