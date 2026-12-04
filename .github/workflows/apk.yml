@@ -70,7 +70,7 @@ jobs:
           ls -l "PlayZen-${{ steps.version.outputs.name }}-debug.apk"
 
       - name: Upload the APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: PlayZen-${{ steps.version.outputs.name }}-debug
           path: PlayZen-${{ steps.version.outputs.name }}-debug.apk
